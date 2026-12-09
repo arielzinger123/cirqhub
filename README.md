@@ -2,9 +2,9 @@
 
 **A project-management case study.** CirqHub is an AI-driven circular-economy platform for physical market vendors: what to do with unsold surplus (donate, barter, reuse), recipe ideas for it, and capacity forecasting for staffing and layout.
 
-**[Live demo](https://cirqhub.base44.app)** · **[Full case study](https://arielzin33-creator.github.io/#project-1)** · Built on Base44, so the application code lives on that platform; this repository documents how the project was run.
+**[Live demo](https://cirqhub.base44.app)** · **[Full case study](https://arielzinger123.github.io/#project-1)** · Built on Base44, so the application code lives on that platform; this repository documents how the project was run.
 
-![CirqHub](https://arielzin33-creator.github.io/assets/projects/project-1.jpg)
+![CirqHub](https://arielzinger123.github.io/assets/projects/project-1.jpg)
 
 ## The problem
 
@@ -35,4 +35,4 @@ Delivered **on schedule**: all eight-plus artifacts and a working end-to-end dem
 
 ---
 
-Ariel Zinger · Technical Project Manager · AI · [Portfolio](https://arielzin33-creator.github.io) · [LinkedIn](https://www.linkedin.com/in/ariel-zinger-1067936b/)
+Ariel Zinger · Technical Project Manager · AI · [Portfolio](https://arielzinger123.github.io) · [LinkedIn](https://www.linkedin.com/in/ariel-zinger-1067936b/)
